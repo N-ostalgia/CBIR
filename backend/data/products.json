@@ -1,0 +1,632 @@
+[
+  {
+    "id": 0,
+    "name": "T-shirt/top #1",
+    "category": "T-shirt/top",
+    "price": 88.11,
+    "description": "Stylish t-shirt/top",
+    "in_stock": true,
+    "image_filename": "product_0.jpg"
+  },
+  {
+    "id": 1,
+    "name": "T-shirt/top #2",
+    "category": "T-shirt/top",
+    "price": 129.38,
+    "description": "Stylish t-shirt/top",
+    "in_stock": true,
+    "image_filename": "product_1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "T-shirt/top #3",
+    "category": "T-shirt/top",
+    "price": 122.16,
+    "description": "Stylish t-shirt/top",
+    "in_stock": true,
+    "image_filename": "product_2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "T-shirt/top #4",
+    "category": "T-shirt/top",
+    "price": 123.14,
+    "description": "Stylish t-shirt/top",
+    "in_stock": true,
+    "image_filename": "product_3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "T-shirt/top #5",
+    "category": "T-shirt/top",
+    "price": 27.98,
+    "description": "Stylish t-shirt/top",
+    "in_stock": true,
+    "image_filename": "product_4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "T-shirt/top #6",
+    "category": "T-shirt/top",
+    "price": 125.09,
+    "description": "Stylish t-shirt/top",
+    "in_stock": true,
+    "image_filename": "product_5.jpg"
+  },
+  {
+    "id": 6,
+    "name": "T-shirt/top #7",
+    "category": "T-shirt/top",
+    "price": 69.21,
+    "description": "Stylish t-shirt/top",
+    "in_stock": true,
+    "image_filename": "product_6.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Trouser #8",
+    "category": "Trouser",
+    "price": 122.98,
+    "description": "Stylish trouser",
+    "in_stock": true,
+    "image_filename": "product_7.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Trouser #9",
+    "category": "Trouser",
+    "price": 136.69,
+    "description": "Stylish trouser",
+    "in_stock": true,
+    "image_filename": "product_8.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Trouser #10",
+    "category": "Trouser",
+    "price": 36.65,
+    "description": "Stylish trouser",
+    "in_stock": true,
+    "image_filename": "product_9.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Trouser #11",
+    "category": "Trouser",
+    "price": 101.59,
+    "description": "Stylish trouser",
+    "in_stock": true,
+    "image_filename": "product_10.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Trouser #12",
+    "category": "Trouser",
+    "price": 139.93,
+    "description": "Stylish trouser",
+    "in_stock": true,
+    "image_filename": "product_11.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Trouser #13",
+    "category": "Trouser",
+    "price": 125.04,
+    "description": "Stylish trouser",
+    "in_stock": true,
+    "image_filename": "product_12.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Trouser #14",
+    "category": "Trouser",
+    "price": 47.27,
+    "description": "Stylish trouser",
+    "in_stock": true,
+    "image_filename": "product_13.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Pullover #15",
+    "category": "Pullover",
+    "price": 78.01,
+    "description": "Stylish pullover",
+    "in_stock": true,
+    "image_filename": "product_14.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Pullover #16",
+    "category": "Pullover",
+    "price": 58.23,
+    "description": "Stylish pullover",
+    "in_stock": true,
+    "image_filename": "product_15.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Pullover #17",
+    "category": "Pullover",
+    "price": 137.61,
+    "description": "Stylish pullover",
+    "in_stock": true,
+    "image_filename": "product_16.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Pullover #18",
+    "category": "Pullover",
+    "price": 103.33,
+    "description": "Stylish pullover",
+    "in_stock": true,
+    "image_filename": "product_17.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Pullover #19",
+    "category": "Pullover",
+    "price": 109.06,
+    "description": "Stylish pullover",
+    "in_stock": true,
+    "image_filename": "product_18.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Pullover #20",
+    "category": "Pullover",
+    "price": 131.9,
+    "description": "Stylish pullover",
+    "in_stock": true,
+    "image_filename": "product_19.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Pullover #21",
+    "category": "Pullover",
+    "price": 101.72,
+    "description": "Stylish pullover",
+    "in_stock": true,
+    "image_filename": "product_20.jpg"
+  },
+  {
+    "id": 21,
+    "name": "Dress #22",
+    "category": "Dress",
+    "price": 132.51,
+    "description": "Stylish dress",
+    "in_stock": true,
+    "image_filename": "product_21.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Dress #23",
+    "category": "Dress",
+    "price": 130.23,
+    "description": "Stylish dress",
+    "in_stock": true,
+    "image_filename": "product_22.jpg"
+  },
+  {
+    "id": 23,
+    "name": "Dress #24",
+    "category": "Dress",
+    "price": 61.46,
+    "description": "Stylish dress",
+    "in_stock": true,
+    "image_filename": "product_23.jpg"
+  },
+  {
+    "id": 24,
+    "name": "Dress #25",
+    "category": "Dress",
+    "price": 130.48,
+    "description": "Stylish dress",
+    "in_stock": true,
+    "image_filename": "product_24.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Dress #26",
+    "category": "Dress",
+    "price": 47.61,
+    "description": "Stylish dress",
+    "in_stock": true,
+    "image_filename": "product_25.jpg"
+  },
+  {
+    "id": 26,
+    "name": "Dress #27",
+    "category": "Dress",
+    "price": 105.9,
+    "description": "Stylish dress",
+    "in_stock": true,
+    "image_filename": "product_26.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Dress #28",
+    "category": "Dress",
+    "price": 22.21,
+    "description": "Stylish dress",
+    "in_stock": true,
+    "image_filename": "product_27.jpg"
+  },
+  {
+    "id": 28,
+    "name": "Coat #29",
+    "category": "Coat",
+    "price": 97.97,
+    "description": "Stylish coat",
+    "in_stock": true,
+    "image_filename": "product_28.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Coat #30",
+    "category": "Coat",
+    "price": 102.3,
+    "description": "Stylish coat",
+    "in_stock": true,
+    "image_filename": "product_29.jpg"
+  },
+  {
+    "id": 30,
+    "name": "Coat #31",
+    "category": "Coat",
+    "price": 134.88,
+    "description": "Stylish coat",
+    "in_stock": true,
+    "image_filename": "product_30.jpg"
+  },
+  {
+    "id": 31,
+    "name": "Coat #32",
+    "category": "Coat",
+    "price": 45.53,
+    "description": "Stylish coat",
+    "in_stock": true,
+    "image_filename": "product_31.jpg"
+  },
+  {
+    "id": 32,
+    "name": "Coat #33",
+    "category": "Coat",
+    "price": 31.32,
+    "description": "Stylish coat",
+    "in_stock": true,
+    "image_filename": "product_32.jpg"
+  },
+  {
+    "id": 33,
+    "name": "Coat #34",
+    "category": "Coat",
+    "price": 44.44,
+    "description": "Stylish coat",
+    "in_stock": true,
+    "image_filename": "product_33.jpg"
+  },
+  {
+    "id": 34,
+    "name": "Coat #35",
+    "category": "Coat",
+    "price": 134.83,
+    "description": "Stylish coat",
+    "in_stock": true,
+    "image_filename": "product_34.jpg"
+  },
+  {
+    "id": 35,
+    "name": "Sandal #36",
+    "category": "Sandal",
+    "price": 54.07,
+    "description": "Stylish sandal",
+    "in_stock": true,
+    "image_filename": "product_35.jpg"
+  },
+  {
+    "id": 36,
+    "name": "Sandal #37",
+    "category": "Sandal",
+    "price": 90.39,
+    "description": "Stylish sandal",
+    "in_stock": true,
+    "image_filename": "product_36.jpg"
+  },
+  {
+    "id": 37,
+    "name": "Sandal #38",
+    "category": "Sandal",
+    "price": 70.61,
+    "description": "Stylish sandal",
+    "in_stock": true,
+    "image_filename": "product_37.jpg"
+  },
+  {
+    "id": 38,
+    "name": "Sandal #39",
+    "category": "Sandal",
+    "price": 79.12,
+    "description": "Stylish sandal",
+    "in_stock": true,
+    "image_filename": "product_38.jpg"
+  },
+  {
+    "id": 39,
+    "name": "Sandal #40",
+    "category": "Sandal",
+    "price": 145.84,
+    "description": "Stylish sandal",
+    "in_stock": true,
+    "image_filename": "product_39.jpg"
+  },
+  {
+    "id": 40,
+    "name": "Sandal #41",
+    "category": "Sandal",
+    "price": 69.23,
+    "description": "Stylish sandal",
+    "in_stock": true,
+    "image_filename": "product_40.jpg"
+  },
+  {
+    "id": 41,
+    "name": "Sandal #42",
+    "category": "Sandal",
+    "price": 139.76,
+    "description": "Stylish sandal",
+    "in_stock": true,
+    "image_filename": "product_41.jpg"
+  },
+  {
+    "id": 42,
+    "name": "Shirt #43",
+    "category": "Shirt",
+    "price": 27.99,
+    "description": "Stylish shirt",
+    "in_stock": true,
+    "image_filename": "product_42.jpg"
+  },
+  {
+    "id": 43,
+    "name": "Shirt #44",
+    "category": "Shirt",
+    "price": 41.2,
+    "description": "Stylish shirt",
+    "in_stock": true,
+    "image_filename": "product_43.jpg"
+  },
+  {
+    "id": 44,
+    "name": "Shirt #45",
+    "category": "Shirt",
+    "price": 117.13,
+    "description": "Stylish shirt",
+    "in_stock": true,
+    "image_filename": "product_44.jpg"
+  },
+  {
+    "id": 45,
+    "name": "Shirt #46",
+    "category": "Shirt",
+    "price": 50.49,
+    "description": "Stylish shirt",
+    "in_stock": true,
+    "image_filename": "product_45.jpg"
+  },
+  {
+    "id": 46,
+    "name": "Shirt #47",
+    "category": "Shirt",
+    "price": 73.9,
+    "description": "Stylish shirt",
+    "in_stock": true,
+    "image_filename": "product_46.jpg"
+  },
+  {
+    "id": 47,
+    "name": "Shirt #48",
+    "category": "Shirt",
+    "price": 93.16,
+    "description": "Stylish shirt",
+    "in_stock": true,
+    "image_filename": "product_47.jpg"
+  },
+  {
+    "id": 48,
+    "name": "Shirt #49",
+    "category": "Shirt",
+    "price": 148.3,
+    "description": "Stylish shirt",
+    "in_stock": true,
+    "image_filename": "product_48.jpg"
+  },
+  {
+    "id": 49,
+    "name": "Sneaker #50",
+    "category": "Sneaker",
+    "price": 35.68,
+    "description": "Stylish sneaker",
+    "in_stock": true,
+    "image_filename": "product_49.jpg"
+  },
+  {
+    "id": 50,
+    "name": "Sneaker #51",
+    "category": "Sneaker",
+    "price": 33.35,
+    "description": "Stylish sneaker",
+    "in_stock": true,
+    "image_filename": "product_50.jpg"
+  },
+  {
+    "id": 51,
+    "name": "Sneaker #52",
+    "category": "Sneaker",
+    "price": 72.77,
+    "description": "Stylish sneaker",
+    "in_stock": true,
+    "image_filename": "product_51.jpg"
+  },
+  {
+    "id": 52,
+    "name": "Sneaker #53",
+    "category": "Sneaker",
+    "price": 71.79,
+    "description": "Stylish sneaker",
+    "in_stock": true,
+    "image_filename": "product_52.jpg"
+  },
+  {
+    "id": 53,
+    "name": "Sneaker #54",
+    "category": "Sneaker",
+    "price": 48.83,
+    "description": "Stylish sneaker",
+    "in_stock": true,
+    "image_filename": "product_53.jpg"
+  },
+  {
+    "id": 54,
+    "name": "Sneaker #55",
+    "category": "Sneaker",
+    "price": 148.36,
+    "description": "Stylish sneaker",
+    "in_stock": true,
+    "image_filename": "product_54.jpg"
+  },
+  {
+    "id": 55,
+    "name": "Sneaker #56",
+    "category": "Sneaker",
+    "price": 117.53,
+    "description": "Stylish sneaker",
+    "in_stock": true,
+    "image_filename": "product_55.jpg"
+  },
+  {
+    "id": 56,
+    "name": "Bag #57",
+    "category": "Bag",
+    "price": 91.2,
+    "description": "Stylish bag",
+    "in_stock": true,
+    "image_filename": "product_56.jpg"
+  },
+  {
+    "id": 57,
+    "name": "Bag #58",
+    "category": "Bag",
+    "price": 86.67,
+    "description": "Stylish bag",
+    "in_stock": true,
+    "image_filename": "product_57.jpg"
+  },
+  {
+    "id": 58,
+    "name": "Bag #59",
+    "category": "Bag",
+    "price": 123.05,
+    "description": "Stylish bag",
+    "in_stock": true,
+    "image_filename": "product_58.jpg"
+  },
+  {
+    "id": 59,
+    "name": "Bag #60",
+    "category": "Bag",
+    "price": 68.99,
+    "description": "Stylish bag",
+    "in_stock": true,
+    "image_filename": "product_59.jpg"
+  },
+  {
+    "id": 60,
+    "name": "Bag #61",
+    "category": "Bag",
+    "price": 123.13,
+    "description": "Stylish bag",
+    "in_stock": true,
+    "image_filename": "product_60.jpg"
+  },
+  {
+    "id": 61,
+    "name": "Bag #62",
+    "category": "Bag",
+    "price": 113.95,
+    "description": "Stylish bag",
+    "in_stock": true,
+    "image_filename": "product_61.jpg"
+  },
+  {
+    "id": 62,
+    "name": "Bag #63",
+    "category": "Bag",
+    "price": 69.6,
+    "description": "Stylish bag",
+    "in_stock": true,
+    "image_filename": "product_62.jpg"
+  },
+  {
+    "id": 63,
+    "name": "Ankle boot #64",
+    "category": "Ankle boot",
+    "price": 128.84,
+    "description": "Stylish ankle boot",
+    "in_stock": true,
+    "image_filename": "product_63.jpg"
+  },
+  {
+    "id": 64,
+    "name": "Ankle boot #65",
+    "category": "Ankle boot",
+    "price": 102.52,
+    "description": "Stylish ankle boot",
+    "in_stock": true,
+    "image_filename": "product_64.jpg"
+  },
+  {
+    "id": 65,
+    "name": "Ankle boot #66",
+    "category": "Ankle boot",
+    "price": 53.0,
+    "description": "Stylish ankle boot",
+    "in_stock": true,
+    "image_filename": "product_65.jpg"
+  },
+  {
+    "id": 66,
+    "name": "Ankle boot #67",
+    "category": "Ankle boot",
+    "price": 103.39,
+    "description": "Stylish ankle boot",
+    "in_stock": true,
+    "image_filename": "product_66.jpg"
+  },
+  {
+    "id": 67,
+    "name": "Ankle boot #68",
+    "category": "Ankle boot",
+    "price": 103.0,
+    "description": "Stylish ankle boot",
+    "in_stock": true,
+    "image_filename": "product_67.jpg"
+  },
+  {
+    "id": 68,
+    "name": "Ankle boot #69",
+    "category": "Ankle boot",
+    "price": 147.9,
+    "description": "Stylish ankle boot",
+    "in_stock": true,
+    "image_filename": "product_68.jpg"
+  },
+  {
+    "id": 69,
+    "name": "Ankle boot #70",
+    "category": "Ankle boot",
+    "price": 124.71,
+    "description": "Stylish ankle boot",
+    "in_stock": true,
+    "image_filename": "product_69.jpg"
+  }
+]
